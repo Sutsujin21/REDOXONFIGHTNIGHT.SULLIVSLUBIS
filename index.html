@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MMA REDOXON FIGHT NIGHT | Tickets & Merch</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="dark-theme">
+
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">MMA<span>HUB</span></div>
+            <i class="fas fa-times" id="close-nav"></i>
+        </div>
+        <ul class="sidebar-links">
+            <li><a href="#home"><i class="fas fa-home"></i> HOME</a></li>
+            <li><a href="#events"><i class="fas fa-bolt"></i> EVENTS</a></li>
+            <li><a href="#merch"><i class="fas fa-shopping-bag"></i> MERCHANDISE</a></li>
+            <li><a href="#promoter"><i class="fas fa-user-tie"></i> PROMOTER</a></li>
+        </ul>
+        <div class="theme-switch-wrapper">
+            <span>LIGHT MODE</span>
+            <label class="theme-switch">
+                <input type="checkbox" id="theme-checkbox">
+                <div class="slider round"></div>
+            </label>
+        </div>
+    </nav>
+
+    <nav class="navbar">
+        <div class="nav-left">
+            <i class="fas fa-bars" id="open-nav"></i>
+            <div class="logo">MMA<span>HUB</span></div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#events">EVENTS</a></li>
+            <li><a href="#merch">MERCH</a></li>
+        </ul>
+        <button class="nav-btn" onclick="openModal()">BUY TICKETS</button>
+    </nav>
+
+    <header id="home" class="hero" style="background-image: linear-gradient(rgba(0,0,0,0.6), #050505), url('slayvsslow.jpeg');">
+        <div class="hero-content" data-aos="zoom-in" data-aos-duration="1500">
+            <span class="tag">WORLD TITLE FIGHT</span>
+            <h1 class="main-title">Sulli vs Lubis</h1>
+            <p class="event-details">SATURDAY, 21 MARCH 2026 | MICC ARENA MEDAN</p>
+            <div class="hero-btns">
+                <button class="btn-primary" onclick="openModal()">GET TICKETS</button>
+            </div>
+        </div>
+    </header>
+
+    <section id="events" class="container">
+        <h2 class="section-heading" data-aos="fade-right">CO-MAIN EVENTS</h2>
+        <div class="event-grid">
+            <div class="event-card" data-aos="fade-up" data-aos-delay="100" style="background-image: linear-gradient(to top, rgba(0,0,0,0.8), transparent), url('aavs.jpeg');">
+                <div class="card-info">
+                    <h3>AMO Sneaky boy VS Alep </h3>
+                    <button class="btn-small" onclick="openModal()">Pesan Tiket</button>
+                </div>
+            </div>
+            <div class="event-card" data-aos="fade-up" data-aos-delay="300" style="background-image: linear-gradient(to top, rgba(0,0,0,0.8), transparent), url('poerba.jpeg');">
+                <div class="card-info">
+                    <h3>Poerba The Rhino VS Verzie The Spicyboy</h3>
+                    <button class="btn-small" onclick="openModal()">Pesan Tiket</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="merch" class="container">
+        <h2 class="section-heading" data-aos="fade-right">OFFICIAL Merchandise x Redoxon Fighters</h2>
+        <div class="merch-grid">
+            <div class="merch-card" data-aos="zoom-in-up" data-aos-delay="100">
+                <div class="merch-img-box"><img src="gloves.jpeg" alt="Gloves"></div>
+                <h4>Official Gloves Lubis</h4>
+                <p>Rp 1.500.000</p>
+                <button class="btn-add">ADD TO CART</button>
+            </div>
+            <div class="merch-card" data-aos="zoom-in-up" data-aos-delay="200">
+                <div class="merch-img-box"><img src="tumbler.jpeg" alt="Tumbler"></div>
+                <h4>Tumbler Poerba Edition</h4>
+                <p>Rp 750.000</p>
+                <button class="btn-add">ADD TO CART</button>
+            </div>
+            <div class="merch-card" data-aos="zoom-in-up" data-aos-delay="300">
+                <div class="merch-img-box"><img src="hoodie.jpeg" alt="Hoodie"></div>
+                <h4>Hoodie Sulli Edition</h4>
+                <p>Rp 850.000</p>
+                <button class="btn-add">ADD TO CART</button>
+            </div>
+            <div class="merch-card" data-aos="zoom-in-up" data-aos-delay="400">
+                <div class="merch-img-box"><img src="gumshield.jpeg" alt="Gumshield"></div>
+                <h4>Fighter Gumshield Amo</h4>
+                <p>Rp 350.000</p>
+                <button class="btn-add">ADD TO CART</button>
+            </div>
+            <div class="merch-card" data-aos="zoom-in-up" data-aos-delay="500">
+                <div class="merch-img-box"><img src="capalep.jpeg" alt="Cap"></div>
+                <h4>Legacy Cap Alep Edition</h4>
+                <p>Rp 250.000</p>
+                <button class="btn-add">ADD TO CART</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="promoter" class="container" data-aos="fade-up">
+        <h2 class="section-heading">MEET THE PROMOTER</h2>
+        <div class="promoter-wrapper">
+            <div class="promoter-card" data-aos="zoom-in" data-aos-delay="200">
+                <div class="promoter-img">
+                    <img src="redoxon.jpeg" alt="Official Promoter">
+                </div>
+                <div class="promoter-info">
+                    <h3>REDOXON Fight Night</h3>
+                    <p>Lead Promoter & Matchmaker</p>
+                    <div class="promoter-socials">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="social-box" data-aos="fade-left" data-aos-delay="400">
+                <h3>FOLLOW OUR JOURNEY</h3>
+                <p>Dapatkan update terbaru mengenai jadwal timbang badan, konferensi pers, dan hasil pertandingan.</p>
+                <div class="official-socials">
+                    <a href="#" class="social-btn instagram">
+                        <i class="fab fa-instagram"></i> @RedoxonFN
+                    </a>
+                    <a href="#" class="social-btn youtube">
+                        <i class="fab fa-youtube"></i> RDX.FN
+                    </a>
+                    <a href="#" class="social-btn tiktok">
+                        <i class="fab fa-tiktok"></i> redoxonfightnight
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 REDOXON Fight NIght. All Rights Reserved. Medan, North Sumatra.</p>
+    </footer>
+
+    <div id="bookingModal" class="modal">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h2>TICKET CHECKOUT</h2>
+                <span class="close-modal" onclick="closeModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="form-side">
+                    <form id="ticketForm">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="Nama Lengkap" required>
+                        <label>Select Category</label>
+                        <select>
+                            <option>VIP Ringside - Rp 5jt</option>
+                            <option>Gold Tier - Rp 2.5jt</option>
+                            <option>Standard - Rp 1jt</option>
+                        </select>
+                        <button type="submit" class="btn-checkout">CONFIRM PAYMENT</button>
+                    </form>
+                </div>
+                <div class="seat-side">
+                    <div class="octagon-arena">OCTAGON</div>
+                    <div class="seat-map" id="seatMap"></div>
+                    <div class="legend">
+                        <span><div class="dot"></div> Avail</span>
+                        <span><div class="dot red"></div> Pick</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
